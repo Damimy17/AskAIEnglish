@@ -12,7 +12,7 @@ const __dirname = path.dirname(__filename);
 
 app.use(express.static(__dirname)); // serves index.html, app.js, etc.
 
-const OPENAI_API_KEY = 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;
+const OPENAI_API_KEY = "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";
 
 app.post("/ask", async (req, res) => {
     const { question } = req.body;
